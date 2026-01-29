@@ -1,0 +1,154 @@
+/* =========================
+   CONTENEDOR GENERAL
+========================= */
+.auth-container {
+  min-height: 100vh;
+  background-color: #000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 30px;
+}
+
+/* =========================
+   LOGO
+========================= */
+.auth-container h1 {
+  font-size: 2.6rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+
+  background: linear-gradient(
+    135deg,
+    #e50914,
+    #8b5cf6,
+    #2563eb
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   CAJA LOGIN / REGISTER
+========================= */
+.auth-box {
+  width: 100%;
+  max-width: 380px;
+
+  padding: 40px 32px;
+  border-radius: 14px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255,255,255,0.04),
+    rgba(255,255,255,0.01)
+  );
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 30px 80px rgba(0,0,0,0.9),
+    inset 0 0 0 1px rgba(255,255,255,0.02);
+}
+
+/* =========================
+   TÍTULO FORM
+========================= */
+.auth-box h2 {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 26px;
+}
+
+/* =========================
+   INPUTS
+========================= */
+.auth-box input {
+  width: 100%;
+  height: 46px;
+  margin-bottom: 14px;
+  padding: 0 14px;
+
+  background-color: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 8px;
+
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.auth-box input::placeholder {
+  color: #777;
+}
+
+.auth-box input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+}
+
+/* =========================
+   BOTÓN
+========================= */
+.auth-box button {
+  width: 100%;
+  height: 46px;
+  margin-top: 6px;
+
+  border-radius: 8px;
+
+  background: linear-gradient(
+    135deg,
+    #e50914,
+    #8b5cf6,
+    #2563eb
+  );
+
+  color: white;
+  font-size: 1rem;
+  font-weight: 800;
+
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-box button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(139,92,246,0.4);
+}
+
+/* =========================
+   TEXTO INFERIOR
+========================= */
+.auth-box p {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #aaa;
+  text-align: center;
+}
+
+.auth-box span {
+  color: #fff;
+  cursor: pointer;
+}
+
+.auth-box span:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 420px) {
+  .auth-box {
+    padding: 30px 22px;
+  }
+
+  .auth-container h1 {
+    font-size: 2.1rem;
+  }
+}

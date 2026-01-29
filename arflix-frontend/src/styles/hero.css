@@ -1,0 +1,164 @@
+/* =========================
+   HERO BASE
+========================= */
+.hero {
+  position: relative;
+  margin-top: 70px; /* respeta navbar */
+  height: calc(100vh - 70px);
+
+  width: 100%;
+  max-width: 100%;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+}
+
+/* =========================
+   OVERLAY LIMPIO
+========================= */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.9) 25%,
+    rgba(0,0,0,0.6) 55%,
+    rgba(0,0,0,0.3) 75%
+  );
+
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 560px;
+  padding: 80px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3.6rem;
+  font-weight: 800;
+  line-height: 1.05;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #e5e5e5;
+}
+
+/* =========================
+   ACCIONES
+========================= */
+.hero-actions {
+  display: flex;
+  gap: 14px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 6px;
+
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.btn.play {
+  background: #fff;
+  color: #000;
+}
+
+.btn.secondary {
+  background: rgba(109,109,110,0.7);
+  color: #fff;
+}
+
+.btn.play:hover {
+  background: #e6e6e6;
+}
+
+.btn.secondary:hover {
+  background: rgba(109,109,110,0.85);
+}
+
+/* =========================
+   NAVEGACIÓN LATERAL
+========================= */
+.hero-nav {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+
+  width: 80px;
+
+  background: none;
+  border: none;
+
+  font-size: 3rem;
+  color: #fff;
+
+  cursor: pointer;
+
+  z-index: 3;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.hero-nav:hover {
+  opacity: 1;
+}
+
+.hero-nav.left {
+  left: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0)
+  );
+}
+
+.hero-nav.right {
+  right: 0;
+  background: linear-gradient(
+    to left,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0)
+  );
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 40px 24px;
+  }
+
+  .hero-content h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-nav {
+    width: 60px;
+    font-size: 2.2rem;
+  }
+}

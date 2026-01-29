@@ -1,0 +1,122 @@
+/* =========================
+   HERO
+========================= */
+.movie-hero {
+  position: relative;
+  min-height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* overlay */
+.movie-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.9) 30%,
+    rgba(0,0,0,0.6) 60%,
+    rgba(0,0,0,0.3) 80%
+  );
+}
+
+/* =========================
+   CONTENIDO
+========================= */
+.movie-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 720px;
+  padding: 140px 80px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  color: white;
+}
+
+/* título */
+.movie-content h1 {
+  font-size: 3.4rem;
+  font-weight: 900;
+  line-height: 1.1;
+}
+
+/* descripción */
+.movie-description {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #e5e5e5;
+}
+
+/* =========================
+   BOTONES
+========================= */
+.movie-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.movie-actions button {
+  padding: 12px 22px;
+  border-radius: 6px;
+
+  background: rgba(109,109,110,0.7);
+  color: white;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.movie-actions button:hover {
+  background: rgba(109,109,110,0.9);
+  transform: translateY(-1px);
+}
+
+.movie-actions .play {
+  background: white;
+  color: black;
+}
+
+.movie-actions .play:hover {
+  background: #e6e6e6;
+}
+
+/* =========================
+   NOT FOUND
+========================= */
+.movie-not-found {
+  padding: 140px 40px;
+  color: white;
+  font-size: 1.2rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .movie-content {
+    padding: 120px 30px;
+  }
+
+  .movie-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .movie-description {
+    font-size: 1rem;
+  }
+
+  .movie-actions {
+    flex-wrap: wrap;
+  }
+}
